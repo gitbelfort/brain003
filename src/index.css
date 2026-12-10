@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #050918;
+  --bg-deep: #091026;
+  --bg-surface: #0D1533;
+  --bg-light: #F4F6FB;
+  --bg-white: #FFFFFF;
+  --brand-blue: #162BFF;
+  --brand-blue-hover: #2E42FF;
+  --brand-cyan: #00D4FF;
+  --text-light: #F8FAFC;
+  --text-muted-dark: #94A3B8;
+  --text-dark: #091026;
+  --text-muted-light: #475569;
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg-void);
+    color: var(--text-light);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono-tech {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Focus visible accessibility */
+:focus-visible {
+  outline: 2px solid var(--brand-cyan);
+  outline-offset: 3px;
+}
+
+/* Subtle atmospheric grid for tech sections */
+.bg-synapse-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(9, 16, 38, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(9, 16, 38, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Smooth reveal animation */
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseFlow {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes scrollCue {
+  0% {
+    transform: translateY(0);
+    opacity: 0.9;
+  }
+  65% {
+    transform: translateY(10px);
+    opacity: 0.2;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0.9;
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-pulse-flow {
+  animation: pulseFlow 3.2s ease-in-out infinite;
+}
+
+.animate-scroll-cue {
+  animation: scrollCue 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-up,
+  .animate-pulse-flow,
+  .animate-scroll-cue {
+    animation: none !important;
+  }
+}
