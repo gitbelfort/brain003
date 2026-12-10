@@ -42,14 +42,14 @@ export function EcosystemSection() {
                   href={BRAND.links.minu}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-2xl bg-white px-5 py-3 transition-transform duration-200 hover:scale-[1.03]"
+                  className="inline-flex items-center transition-transform duration-200 hover:scale-[1.03]"
                 >
                   <img
-                    src="/assets/logos/logo-minu.png"
+                    src="/assets/logos/logo-minu-branca.png"
                     alt="Logotipo oficial Minu"
                     loading="lazy"
                     className="h-12 w-auto object-contain sm:h-14"
-                    style={{ mixBlendMode: 'multiply' }}
+                    style={{ mixBlendMode: 'screen' }}
                   />
                 </a>
                 <a
@@ -133,14 +133,14 @@ export function EcosystemSection() {
                   href={BRAND.links.core}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-2xl bg-white px-5 py-2.5 transition-transform duration-200 hover:scale-[1.03]"
+                  className="inline-flex items-center transition-transform duration-200 hover:scale-[1.03]"
                 >
                   <img
-                    src="/assets/logos/logo-core-preta.png"
+                    src="/assets/logos/logo-core-branca.png"
                     alt="Logotipo oficial Core Mídia"
                     loading="lazy"
-                    className="h-16 w-auto object-contain sm:h-20"
-                    style={{ mixBlendMode: 'multiply' }}
+                    className="h-14 w-auto object-contain sm:h-16"
+                    style={{ mixBlendMode: 'screen' }}
                   />
                 </a>
                 <a
