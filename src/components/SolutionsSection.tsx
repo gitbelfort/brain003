@@ -29,7 +29,7 @@ export function SolutionsSection({ onSelectSolutionForContact }: SolutionsSectio
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-slate-400 sm:text-base">
-            Cada módulo resolve um gargalo prático de marketing, cliente ou produto — com a camada
+            Cada módulo resolve um gargalo prático de marketing, cliente ou produto, com a camada
             técnica identificada em tags.
           </p>
         </div>

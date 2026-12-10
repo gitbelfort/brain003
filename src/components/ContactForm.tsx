@@ -183,7 +183,7 @@ export function ContactForm({
             <Info className="mt-0.5 h-5 w-5 shrink-0 text-amber-300" />
             <div>
               <p className="font-semibold text-white">
-                Dados validados — integração de envio ainda não conectada
+                Dados validados: integração de envio ainda não conectada
               </p>
               <p className="mt-1 text-xs leading-relaxed text-amber-100/90">
                 Todos os campos foram validados corretamente, mas nenhuma mensagem foi enviada

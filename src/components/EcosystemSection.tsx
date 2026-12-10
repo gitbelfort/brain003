@@ -27,7 +27,7 @@ export function EcosystemSection() {
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-slate-300 sm:text-base">
-            Integrada à ARKA Holding — grupo controlador da Minu e da Core Mídia Tech — conectando
+            Integrada à ARKA Holding (grupo controlador da Minu e da Core Mídia Tech), conectando
             inteligência artificial a fidelidade e mídia.
           </p>
         </div>

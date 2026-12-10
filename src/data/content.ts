@@ -104,7 +104,7 @@ export const HOW_IT_WORKS_STEPS: HowItWorksStep[] = [
     title: 'Execute',
     subtitle: 'Ação direta com aprendizado contínuo',
     summary:
-      'Os agentes executam o plano nas ferramentas da operação. Quando a decisão pede supervisão humana, o time atua por dashboards, painéis e kanbans — e cada resultado realimenta o ciclo.',
+      'Os agentes executam o plano nas ferramentas da operação. Quando a decisão pede supervisão humana, o time atua por dashboards, painéis e kanbans, e cada resultado realimenta o ciclo.',
     takeaway: 'O ciclo não termina no relatório: cada resultado melhora o próximo passo.',
     tags: ['Execução por Agentes', 'Supervisão Humana', 'Painéis & Kanbans', 'Loop Contínuo'],
     image: '/assets/images/rede-inteligencia.jpg',
@@ -119,7 +119,7 @@ export const DIFFERENTIATORS = [
     number: '01',
     title: 'Integração estratégica do ecossistema',
     description:
-      'Acesso, por meio de parcerias diretas, a dados de consumo, fidelização, mídia e comportamento — sem depender apenas de integrações genéricas.',
+      'Acesso, por meio de parcerias diretas, a dados de consumo, fidelização, mídia e comportamento, sem depender apenas de integrações genéricas.',
   },
   {
     id: 'consumo',

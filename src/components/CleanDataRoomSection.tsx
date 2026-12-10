@@ -45,7 +45,7 @@ export function CleanDataRoomSection() {
                     </div>
                     <p className="mt-2 text-sm leading-relaxed text-slate-300">
                       A Brain003 se conecta ao armazenamento já utilizado pelo cliente. O dado não é
-                      copiado, movido nem muda de dono — a plataforma atua como camada de
+                      copiado, movido nem muda de dono: a plataforma atua como camada de
                       processamento.
                     </p>
                   </div>
@@ -128,7 +128,7 @@ export function CleanDataRoomSection() {
                 <div className="mt-4 flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5 text-center">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#00D4FF]" />
                   <p className="text-xs text-slate-300">
-                    Retorno em <span className="font-semibold text-white">segmentos, lookalikes e insights agregados</span> — sem exposição de dados brutos entre as partes.
+                    Retorno em <span className="font-semibold text-white">segmentos, lookalikes e insights agregados</span>, sem exposição de dados brutos entre as partes.
                   </p>
                 </div>
               </div>

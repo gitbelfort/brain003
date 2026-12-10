@@ -32,7 +32,7 @@ export function HowItWorksSection() {
           </div>
           <p className="text-base leading-relaxed text-slate-600 lg:col-span-5">
             Agentes analistas, estrategistas e cientistas de dados traduzem perguntas de negócio em
-            execução prática — em um ciclo fechado de aprendizado contínuo.
+            execução prática, em um ciclo fechado de aprendizado contínuo.
           </p>
         </div>
 
@@ -142,7 +142,7 @@ export function HowItWorksSection() {
             >
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#00D4FF]/30 bg-[#162BFF]/20 px-3.5 py-1 font-mono-tech text-xs font-semibold text-[#93C5FD]">
-                  {activeStep.step} — {activeStep.title}
+                  {activeStep.step} · {activeStep.title}
                 </div>
 
                 <h3 className="mt-4 font-display text-2xl font-bold text-white sm:text-3xl">
